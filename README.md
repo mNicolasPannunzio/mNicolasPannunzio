@@ -65,6 +65,19 @@ Aplicación de escritorio para Windows (10/11) orientada a la gestión comercial
 
 * **Tecnologías:** `C#` • `.NET Framework` • `Windows Forms` • `MaterialSkin.2` • `SQL Server` • `API REST`
 
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/e4aed68d-5238-43c6-90b3-366726d3d1be" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/6b3610f5-d099-4958-8668-1204d579142f" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/36b8c60c-d648-462e-9c88-6640c572c3d8" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/62cad514-4071-4c48-8c3e-23438258ada1" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/d1b60a8c-4cb0-490c-af70-6a3dc31d123f" />
+  <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/a0d2b784-5ef0-4bcc-836d-711327396a4a" />
+
+
+
+
+
+
+
 ---
 
 ### 🛍️ [Brightness.Store - E-Commerce Web](https://github.com/Tomas-Larrazet/Proyecto-Pagina-Web-Taller-de-Programacion-I-2026)
@@ -72,12 +85,30 @@ Tienda web desarrollada en modalidad colaborativa para un emprendimiento local d
 
 * **Tecnologías:** `PHP` • `Laravel` • `MariaDB` • `Bootstrap` • `HTML5` • `CSS3`
 
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c0d0e15e-07c4-4ebc-b41e-10960046cfbe" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/b2bf68fd-6460-4601-a96d-8092160f8ae9" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/92e9f36c-4bdd-4ff1-97fb-f9700e7be886" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/aeb5a8f5-fba5-4096-8e9e-534ed04927a3" />
+
+
+
+
+
 ---
 
 ### 🏥 [Guaraní Turnos Médicos - Base de Datos Relacional](https://github.com/mNicolasPannunzio/proyecto-bd1-equipo_52)
 Modelado completo (conceptual, lógico y físico) e implementación de una base de datos relacional con soporte ACID para un sistema de gestión de turnos médicos. Incluye automatización y reglas de negocio a nivel de motor mediante programación SQL avanzada.
 
 * **Tecnologías:** `SQL Server` • `T-SQL (DDL/DML/DCL)` • `Stored Procedures` • `Triggers` • `Vistas` • `Modelado DER`
+
+<img width="400" height="300" alt="DER_BD1" src="https://github.com/user-attachments/assets/51c6117c-95d3-4603-ab2b-98523b553796" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/687d4e4a-2a33-4a61-b98e-69b84bf3aabf" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/39d735b0-89fc-47de-9e28-22671d11e914" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c486caae-6d8b-4a6b-9e56-0cd2d95eace9" />
+
+
+
+
 
 ---
 
